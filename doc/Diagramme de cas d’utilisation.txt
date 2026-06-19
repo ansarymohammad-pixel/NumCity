@@ -1,0 +1,67 @@
+                 Système NumCity
+        ┌─────────────────────────────────┐
+        │                                 │
+Citoyen │  S'inscrire                     │
+ ───────┼────────────────────────────────▶│
+        │                                 │
+Citoyen │  Se connecter                   │
+ ───────┼────────────────────────────────▶│
+        │                                 │
+Citoyen │  Consulter les lieux utiles     │
+ ───────┼────────────────────────────────▶│
+        │                                 │
+Citoyen │  Proposer un nouveau lieu       │
+ ───────┼────────────────────────────────▶│
+        │                                 │
+Citoyen │  Demander modification d'un lieu│
+ ───────┼────────────────────────────────▶│
+        │                                 │
+Admin   │  Valider une proposition        │
+ ───────┼────────────────────────────────▶│
+        │                                 │
+Admin   │  Refuser une proposition        │
+ ───────┼────────────────────────────────▶│
+        │                                 │
+Admin   │  Gérer les types de lieux       │
+ ───────┼────────────────────────────────▶│
+        │                                 │
+Admin   │  Gérer les zones géographiques  │
+ ───────┼────────────────────────────────▶│
+        └─────────────────────────────────┘
+
+Acteurs :
+- Citoyen
+- Administrateur / Mairie
+
+Cas d’utilisation du citoyen :
+- S’inscrire
+- Se connecter
+- Consulter les lieux
+- Proposer un nouveau lieu
+- Demander la modification d’un lieu existant
+
+Cas d’utilisation de l’administrateur :
+- Valider une proposition
+- Refuser une proposition
+- Gérer les lieux
+- Gérer les types de lieux
+- Gérer les zones géographiques
+
+
+Utilisateur
+      │
+      │ propose
+      ▼
+ Proposition
+      │
+      │ concerne
+      ▼
+     Lieu
+      │
+      │ appartient à
+      ▼
+     Zone
+      │
+      │ est composée de
+      ▼
+  Points GPS
